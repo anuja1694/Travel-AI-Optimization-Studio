@@ -198,6 +198,32 @@ Tone adherence
 Behavioral alignment
 The fine-tuned model produced responses closer to the desired travel-assistant style.
 
+
+Responsible AI
+This project follows Microsoft's Responsible AI Framework.
+
+Map
+Identified potential risks such as inaccurate travel advice, hallucinations, and inconsistent behavior.
+
+Measure
+Compared Base, Prompt Engineered, and Fine-Tuned models using a structured evaluation framework.
+
+Mitigate
+Applied:
+
+Prompt Engineering
+Fine-Tuning
+Azure AI Foundry Guardrails
+Manage
+Implemented:
+
+Monitoring strategy
+User feedback process
+Incident response plan
+Rollback plan
+Transparency guidelines
+
+
 Lessons Learned
 This project demonstrated that:
 
